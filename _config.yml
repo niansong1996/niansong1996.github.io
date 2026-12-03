@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Ansong Ni"
   avatar           : "ansong-ni.jpeg"
-  bio              : "PhD student at Yale University. I study natural language and programming language"
-  location         : "New Haven, CT"
+  bio              : "Research Scientist at MSL working on multi-agent RL""
+  location         : "Menlo Park, CA"
   employer         :
 #  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=4IA1clAAAAAJ"
-  email            :  ansong.ni <at> yale <dot> edu
+  email            :  ansongni <at> meta <dot> com
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
