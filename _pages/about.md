@@ -8,20 +8,19 @@ redirect_from:
   - /about.html
 ---
 
-About Me
+Bio
 ------
-Hi! I am **Ansong Ni (倪安松)**, a Research Scientist at [Meta FAIR](https://ai.meta.com). Previously, I finished my PhD in the [Computer Science Department](https://cpsc.yale.edu) at [Yale University](https://yale.edu), advised by [Prof. Arman Cohan](https://armancohan.com/), and (the late) [Prof. Dragomir Radev](http://www.cs.yale.edu/homes/radev). 
-Prior to Yale, I obtained my M.S. in CS degree from [School of Computer Science](https://cs.cmu.edu) at [Carnegie Mellon University](https://cmu.edu) and B.Eng. from [Nanjing University](https:ww.//nju.edu.cn) in China.
+Hi! I am **Ansong Ni (倪安松)**, a Research Scientist at [Meta Superintelligence Labs (MSL)](https://ai.meta.com), working on multi-agent RL training. 
 
+Previously, I finished obtained my PhD from [Yale University](https://yale.edu), advised by [Prof. Arman Cohan](https://armancohan.com/), and (the late) [Prof. Dragomir Radev](http://www.cs.yale.edu/homes/radev). 
+Prior to Yale, I obtained my M.S. in CS degree from [School of Computer Science](https://cs.cmu.edu) at [Carnegie Mellon University](https://cmu.edu) and B.Eng. from [Nanjing University](https:ww.//nju.edu.cn) in China.
 I worked as a research intern at [Google DeepMind](https://www.deepmind.com/) (Summer 2023), [Meta AI](https://www.facebook.com/MetaAI/) (Summer 2022), [MSR Redmond](https://www.microsoft.com/en-us/research/group/deep-learning-group) (Summer 2021), [AI2](https://allenai.org) (Summer 2020), [MSR Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) (Summer, Fall 2017).
 
-Research Interest
+Research Overview 
 ------
-I teach large language models (LLMs) to solve complex tasks by reasoning in natural language and formal language (e.g., code). More recently, I'm interested in the domain of self-improving LLMs using synthetic data. 
+I joined FAIR in 2024 to start working on multi-agent systems because I believe this is the next frontier of scaling. I shipped multi-agent capabilties into Muse Spark 🥑 and Muse Wonder 🍉 models, starting from [Muse Spark 1.1 release](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/). I also published several papers on multi-agent infra and training methods, such as [MATRIX (MLSys'26)](https://arxiv.org/abs/2511.21686), [Collaborative Reasoner (NeurIPS'25)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/221ae0f5de12f7b9803af2656ee7902d-Abstract-Conference.html), [HandRaiser (ICLR'26)](https://arxiv.org/abs/2604.06452), [ScaleMAS](https://arxiv.org/abs/2610.16120).
 
-Previously, I have also done research in more traditional NLP tasks, as semantic parsing, question answering and text summarization.
-
-For more details about my research, please refer to my publication list below.
+During grad school, my research focus was on LLM for Code, more specifically on how to train LLMs to better use or understand code execution, such as [LEVER (ICML'23)](https://arxiv.org/abs/2302.08468) or [NExT (ICML'24)](https://arxiv.org/abs/2404.14662).
  
 Selected Publications and Preprints
 ------
