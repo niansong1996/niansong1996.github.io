@@ -18,7 +18,7 @@ I worked as a research intern at [Google DeepMind](https://www.deepmind.com/) (S
 
 Research Overview 
 ------
-I joined FAIR in 2024 to start working on multi-agent systems because I believe this is the next frontier of scaling. I shipped multi-agent capabilties into **Muse Spark** 🥑 and **Muse Wonder** 🍉 models, starting from [Muse Spark 1.1 release](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/). I also published several papers on multi-agent infra and training methods, such as [MATRIX (MLSys'26)](https://arxiv.org/abs/2511.21686), [Collaborative Reasoner (NeurIPS'25)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/221ae0f5de12f7b9803af2656ee7902d-Abstract-Conference.html), [HandRaiser (COLM'26)](https://arxiv.org/abs/2604.06452), [ScaleMAS](https://arxiv.org/abs/2610.16120).
+I joined FAIR in 2024 to start working on multi-agent systems, I shipped multi-agent capabilties into **Muse Spark** 🥑 and **Muse Wonder** 🍉 models, starting from [Muse Spark 1.1 release](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/). I also published several papers on multi-agent infra and training methods, such as [MATRIX (MLSys'26)](https://arxiv.org/abs/2511.21686), [Collaborative Reasoner (NeurIPS'25)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/221ae0f5de12f7b9803af2656ee7902d-Abstract-Conference.html), [HandRaiser (COLM'26)](https://arxiv.org/abs/2604.06452), [ScaleMAS](https://arxiv.org/abs/2610.16120).
 
 During grad school, my research focus was on LLM for Code, more specifically on how to train LLMs to better use or understand code execution, such as [LEVER (ICML'23)](https://arxiv.org/abs/2302.08468) or [NExT (ICML'24)](https://arxiv.org/abs/2404.14662).
  
@@ -27,64 +27,38 @@ Selected Publications and Preprints
 **For a full list, please refer to my [Google Scholar](https://scholar.google.com/citations?user=4IA1clAAAAAJ&hl=en) or [Semantic Scholar](https://www.semanticscholar.org/author/Ansong-Ni/33981736).**   
 *(\* denotes equal contribution)*
 
+* Zhenting Qi, Zhuokai Zhao, Rulin Shao, Kerem Oktar, Zhiyuan Yao, Himabindu Lakkaraju, Wen-tau Yih, <u>Ansong Ni</u>, Bhargavi Paranjape, and Yilun Du  
+**Scaling Multi-Agent Intelligence with Substrate-Centric Coordination**  
+Preprint.  
+    [\[arxiv\]](https://arxiv.org/abs/2610.16120)
+
+* Danqing Wang, Da Yin, Ruta Desai, Lei Li, Asli Celikyilmaz, and <u>Ansong Ni</u>  
+**Learning to Interrupt in Language-based Multi-agent Communication**  
+The 2026 Conference on Language Modeling (COLM'26)  
+    [\[arxiv\]](https://arxiv.org/abs/2604.06452)
+
+* Dong Wang, Yang Li, <u>Ansong Ni</u>, Ching-Feng Yeh, Youssef Emad, Xinjie Lei, Liam Robbins, Karthik Padthe, Hu Xu, Xian Li, Asli Celikyilmaz, Ramya Raghavendra, Lifei Huang, Carole-Jean Wu, and Shang-Wen Li  
+**Matrix: Peer-to-Peer Multi-Agent Synthetic Data Generation Framework**  
+The 2026 Conference on Machine Learning Systems (MLSys'26)  
+    [\[arxiv\]](https://arxiv.org/abs/2511.21686)  
+    [\[code\]](https://github.com/facebookresearch/matrix)
+
+* <u>Ansong Ni</u>*, Ruta Desai*, Yang Li, Xinjie Lei, Dong Wang, Jiemin Zhang, Jane Yu, Ramya Raghavendra, Gargi Ghosh, Daniel Li, and Asli Celikyilmaz  
+**Collaborative Reasoner: Self-Improving Social Agents with Synthetic Conversations**  
+The 2025 Conference on Neural Information Processing Systems (NeurIPS'25)  
+    [\[paper\]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/221ae0f5de12f7b9803af2656ee7902d-Abstract-Conference.html)  
+    [\[code\]](https://github.com/facebookresearch/collaborative-reasoner)
+
 * <u>Ansong Ni</u>, Miltiadis Allamanis, Arman Cohan, Yinlin Deng, Kensen Shi, Charles Sutton, Pengcheng Yin  
 **NExT: Teaching Large Language Models to Reason about Code Execution**  
-Preprint.  
+The 2024 International Conference on Machine Learning (ICML'24)  
     [\[arxiv\]](https://arxiv.org/abs/2404.14662)
-
-* <u>Ansong Ni</u>, Pengcheng Yin, Yilun Zhao, Martin Riddell, Troy Feng, Rui Shen, Stephen Yin, Ye Liu, Semih Yavuz, Caiming Xiong, Shafiq Joty, Yingbo Zhou, Dragomir Radev, and Arman Cohan  
-**L2CEval: Evaluating Language-to-Code Generation Capabilities of Large Language Models**  
-Preprint.  
-    [\[arxiv\]](https://arxiv.org/abs/2309.17446)
 
 * <u>Ansong Ni</u>, Srini Iyer, Dragomir Radev, Ves Stoyanov, Wen-tau Yih, Sida I. Wang, and Xi Victoria Lin  
 **LEVER: Learning to Verify Language-to-Code Generation with Execution**    
 The 2023 International Conference on Machine Learning (ICML'23)  
     [\[arxiv\]](https://arxiv.org/abs/2302.08468)
     [\[code\]](https://github.com/niansong1996/lever)  
-
-* <u>Ansong Ni</u>, Jeevana Priya Inala, Chenglong Wang, Oleksandr Polozov, Christopher Meek, Dragomir Radev, and Jianfeng Gao   
-**Learning Math Reasoning from Self-Sampled Correct and Partially-Correct Solutions**    
-The 2023 International Conference on Learning Representations (ICLR'23)  
-    [\[arxiv\]](https://arxiv.org/abs/2205.14318)
-    [\[code\]](https://github.com/microsoft/TraceCodegen)
-
-* Zhangir Azerbayev, <u>Ansong Ni</u>, Hailey Schoelkopf, and Dragomir Radev  
-**Explicit Knowledge Transfer for Weakly-Supervised Code Generation**   
-Deep Learning For Code (DL4C) Workshop @ ICLR'23  
-    [\[arxiv\]](https://arxiv.org/abs/2211.16740)     
-
-* Tianbao Xie\*, Chen Henry Wu\*,..., <u>Ansong Ni</u>,..., Rui Zhang, Noah A. Smith, Luke Zettlemoyer, and Tao Yu  
-**UnifiedSKG: Unifying and Multi-Tasking Structured Knowledge Grounding with Text-to-Text Language Models**  
-The 2022 Conference on Empirical Methods in Natural Language Processing (EMNLP'22)  
-    [\[arxiv\]](https://arxiv.org/abs/2201.05966)
-    [\[website\]](https://unifiedskg.com/)
-    [\[code\]](https://github.com/HKUNLP/UnifiedSKG)  
-
-* <u>Ansong Ni</u>, Matt Gardner, and Pradeep Dasigi  
-**Mitigating False-Negative Contexts in Multi-document Question Answering with Retrieval Marginalization**  
-The 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP'21)  
-    [\[arxiv\]](https://arxiv.org/abs/2103.12235) 
-    [\[code\]](https://github.com/niansong1996/retrieval_marginalization)
-
-* <u>Ansong Ni</u>, Zhangir Azerbayev, Mutethia Mutuma, Troy Feng, Yusen Zhang, Tao Yu, Ahmed Hassan Awadallah, and Dragomir Radev*  
-**SummerTime: Text Summarization Toolkit for Non-experts**  
-The 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP'21) Demo Track
-    [\[arxiv\]](https://arxiv.org/abs/2108.12738) 
-    [\[code\]](https://github.com/Yale-LILY/SummerTime) (230+ stars)
-
-* <u>Ansong Ni*</u>, Daniel Ramos\*, Aidan Yang, Ines Lynce, Vasco Manquinho, Ruben Martins, and Claire Le Goues  
-**SOAR: A Synthesis Approach for Data Science API Refactoring**  
-The 43th International Conference on Software Engineering (ICSE'21)  
-    [\[arxiv\]](https://arxiv.org/abs/2102.06726)
-    [\[code\]](https://github.com/danieltrt/SOAR)
-    [\[talk\]](https://www.youtube.com/watch?v=RDRVGkVwcQQ)
-
-* <u>Ansong Ni</u>, Pengcheng Yin, and Graham Neubig   
-**Merging Weak and Active Supervision for Semantic Parsing**   
-The 34th AAAI Conference on Artificial Intelligence (AAAI'20)   
-    [\[arxiv\]](http://arxiv.org/abs/1911.12986)
-    [\[code\]](https://github.com/niansong1996/wassp)
 
 Talks and Presentations
 ------
@@ -103,17 +77,12 @@ Guest Lecture @ Yale CPSC 488/588 "AI Foundation Models", Dec 2023 | @ HKU "Natu
 
 Professional Services
 ------
+* **Area Chair** 
+  * ICML, NeurIPS, ICLR
+
 * **Program Committee/Reviewer** 
-  * ICLR 2024
-  * ICML 2023, 2024
-  * NeurIPS 2022, 2023, 2024
-  * COLM 2024
-  * ACL 2023, 2024
-  * EMNLP 2022
-  * ACL Rolling Reviews (ARR) 2021-2022
-  * DL4C Workshop @ ICLR 2023
-  * SUKI Workshop @ NAACL 2022
-  * IntEx-SemPar Workshop @ EMNLP 2020
+  * ICLR, ICML, NeurIPS
+  * COLM, ACL (ARR), EMNLP
 
 Work Experience
 ------
